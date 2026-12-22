@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskFlow-project-in-DSA-in-3rd-semester-
 Intelligent Task Scheduling System using C++ and DSA
 # TaskFlow: Intelligent Task Scheduling System
@@ -92,3 +93,7 @@ POST /api/tasks body: `{"title":"Exam","description":"","priority":5}`
 ## Limitations and future work
 Local, single-user; no editing or deadlines; algorithm choice resets to heap on restart.
 Future: edit tasks, due dates, aging to prevent starvation of low priorities.
+=======
+# TaskFlow-project-in-DSA
+Intelligent Task Scheduling System using C++ and DSA
+>>>>>>> 42f02ce75083cb31062ea4edb9e57fa1e95ee781
